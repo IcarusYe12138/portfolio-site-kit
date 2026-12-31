@@ -140,28 +140,14 @@ portfolio-site-kit/
 
 ## Install
 
-**npm package**: [`@icaruye/portfolio-site-kit`](https://www.npmjs.com/package/@icaruye/portfolio-site-kit)
-
-Fastest — npm (no git needed, works well where GitHub is slow):
+Install directly from GitHub — no npm package or build step required:
 
 ```bash
-npx @icaruye/portfolio-site-kit@latest
+git clone https://github.com/IcarusYe12138/portfolio-site-kit.git \
+  ~/.agents/skills/portfolio-site-kit
 ```
 
-The installer auto-detects your agent's skills directory (TRAE / Claude Code / Codex / Cursor / OpenCode); add `--dir <path>` to choose manually, `--force` to overwrite an existing install.
-
-Alternatives:
-
-```bash
-# Git clone
-git clone https://github.com/IcarusYe12138/Portfolio-site-by-IcarusYe.git \
-  ~/.trae-cn/skills/portfolio-site-kit
-
-# vercel-labs skills CLI
-npx skills add https://github.com/IcarusYe12138/Portfolio-site-by-IcarusYe
-```
-
-(Or just copy the repository folder into your skills directory.) Afterwards, saying "build a portfolio / restyle it / add languages / fix mainland access" auto-invokes it. `tools/` and `examples/` ship with the package.
+For Claude Code, Codex, TRAE, or other compatible agents, symlink or copy the cloned folder into your agent's skills directory (for example `~/.claude/skills/portfolio-site-kit`). Afterwards, asking to build a portfolio, restyle it, add languages, or fix mainland-China media access invokes the skill automatically. `tools/` and `examples/` ship directly inside the repository.
 
 ## Recommended toolchain
 
@@ -249,6 +235,30 @@ Installation discipline: the agent never installs an MCP or skill without your e
 [MIT](LICENSE) · Copyright (c) 2026 IcarusYe12138
 
 The methodology and code skeletons are free to reuse; the portfolio they were distilled from remains the author's own work.
+
+## Frequently Asked Questions
+
+**Is this a template or a methodology?**  
+It is a methodology with zero-dependency component skeletons (`templates/`), font/audit tools (`tools/`), and theme-split references (`references/`). Visual identity stays yours.
+
+**Why zero frameworks and zero build step?**  
+Hand-written HTML/CSS/JS deploys straight to Cloudflare Pages with no bundler drift, tiny payloads, and predictable cross-region loading in both Hong Kong/overseas and mainland China.
+
+**How is it installed now?**  
+Directly from GitHub via `git clone`. npm packaging was removed to keep distribution single-source and maintenance-light.
+
+## Related AI Agent Skills
+
+| Repository | Purpose |
+| --- | --- |
+| [html-ppt-editor](https://github.com/IcarusYe12138/html-ppt-editor) | Universal Material 3 Expressive preview HUD, in-browser visual editor, 15-locale/RTL UI, and vector PDF exporter for HTML decks |
+| [corporate-writing-skills](https://github.com/IcarusYe12138/corporate-writing-skills) | Bundled PR & corporate communications suite with Guardian-style English register and EN/ZH anti-AI polish |
+| [latex-cv](https://github.com/IcarusYe12138/latex-cv) | Prebuilt XeLaTeX CV/resume templates and agent-driven workflow to shape, page-fit, and compile PDFs |
+| [portfolio-site-kit](https://github.com/IcarusYe12138/portfolio-site-kit) | Zero-build trilingual (EN / 简中 / 繁中) personal portfolio static-site methodology for global + mainland-China reach |
+| [html-research-dashboard](https://github.com/IcarusYe12138/html-research-dashboard) | Single-file, zero-dependency HTML decision dashboards & research reports (Linear, Apple/Kimi, news-press skins) |
+| [polyu-course-site](https://github.com/IcarusYe12138/polyu-course-site) | Unofficial PolyU student skill turning syllabi and assignment briefs into bilingual HTML course pages |
+| [apa7-citation](https://github.com/IcarusYe12138/apa7-citation) | Complete APA 7th edition citation, reference-list, hanging-indent, and APA 6→7 rules for academic writing |
+| [codex-transcript](https://github.com/IcarusYe12138/codex-transcript) | Export Codex CLI JSONL session logs into single-file bilingual HTML transcripts with redacted secrets |
 
 ## Link freshness
 

@@ -140,28 +140,14 @@ portfolio-site-kit/
 
 ## 安裝
 
-**npm 包**：[`@icaruye/portfolio-site-kit`](https://www.npmjs.com/package/@icaruye/portfolio-site-kit)
-
-最快——npm（唔使 git，GitHub 慢嘅地區都裝得順）：
+直接由 GitHub 拉取安裝（已移除 npm 套件派發，統一單源維護）：
 
 ```bash
-npx @icaruye/portfolio-site-kit@latest
+git clone https://github.com/IcarusYe12138/portfolio-site-kit.git \
+  ~/.agents/skills/portfolio-site-kit
 ```
 
-安裝器會自動探測你個 agent skills 目錄（TRAE / Claude Code / Codex / Cursor / OpenCode）；加 `--dir <路徑>` 手動指定，`--force` 覆蓋已有安裝。
-
-其他方式：
-
-```bash
-# Git clone
-git clone https://github.com/IcarusYe12138/Portfolio-site-by-IcarusYe.git \
-  ~/.trae-cn/skills/portfolio-site-kit
-
-# vercel-labs skills CLI
-npx skills add https://github.com/IcarusYe12138/Portfolio-site-by-IcarusYe
-```
-
-（或者直接將倉庫資料夾複製入你嘅 skills 目錄。）之後你講「起作品集 / 改版 / 加語言 / 解決內地開唔到」，agent 會自動調用。`tools/` 同 `examples/` 隨包派發。
+亦可複製或建立符號連結至你的 agent skills 目錄（例如 `~/.claude/skills/portfolio-site-kit` 或 `~/.trae-cn/skills/portfolio-site-kit`）。之後你講「起作品集 / 改版 / 加語言 / 解決內地開唔到」，agent 會自動調用。`tools/` 同 `examples/` 隨倉庫提供。
 
 ## 推薦工具鏈
 
@@ -245,6 +231,19 @@ npx skills add https://github.com/IcarusYe12138/Portfolio-site-by-IcarusYe
 [MIT](LICENSE) · Copyright (c) 2026 IcarusYe12138
 
 方法論與代碼骨架可以自由重用；佢提煉來源嘅作品集仍歸作者本人所有。
+
+## 相關 AI Agent Skills
+
+| 倉庫 | 用途 |
+| --- | --- |
+| [html-ppt-editor](https://github.com/IcarusYe12138/html-ppt-editor) | 通用 Material 3 Expressive HTML 簡報預覽 HUD、可視化編輯器、15 語系/RTL 與矢量 PDF 匯出 |
+| [corporate-writing-skills](https://github.com/IcarusYe12138/corporate-writing-skills) | 企業傳播與公關寫作套件：持份者分析、8 類文體、衛報體例與中英去 AI 腔 |
+| [latex-cv](https://github.com/IcarusYe12138/latex-cv) | 預製 XeLaTeX 履歷範本與 Agent 工作流：迭代打磨、控頁數並匯出可投遞 PDF |
+| [portfolio-site-kit](https://github.com/IcarusYe12138/portfolio-site-kit) | 零建構三語（EN / 简中 / 繁中）個人作品集靜態站方法論，兼顧海外與內地訪問 |
+| [html-research-dashboard](https://github.com/IcarusYe12138/html-research-dashboard) | 單文件零依賴 HTML 決策儀表板與調研報告（Linear、Apple/Kimi、報刊風格） |
+| [polyu-course-site](https://github.com/IcarusYe12138/polyu-course-site) | 非官方理大（PolyU）學生工具：將課程大綱與作業要求轉為雙語單文件 HTML 網頁 |
+| [apa7-citation](https://github.com/IcarusYe12138/apa7-citation) | 完整 APA 第 7 版引用、參考文獻列表、懸掛縮排與 APA 6→7 規則 |
+| [codex-transcript](https://github.com/IcarusYe12138/codex-transcript) | 將 Codex CLI JSONL 會話匯出為雙語單文件 HTML 審計記錄（自動脫敏） |
 
 ## 連結時效
 
